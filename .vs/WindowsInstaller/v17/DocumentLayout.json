@@ -1,0 +1,215 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|c:\\users\\alexey\\documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u043C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\windowsinstaller\\windowsinstaller\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|solutionrelative:windowsinstaller\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|c:\\users\\alexey\\documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u043C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\windowsinstaller\\windowsinstaller\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|solutionrelative:windowsinstaller\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\windowsinstaller\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|solutionrelative:windowsinstaller\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\windowsinstaller\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|solutionrelative:windowsinstaller\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\windowsinstaller\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|solutionrelative:windowsinstaller\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\windowsinstaller\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|solutionrelative:windowsinstaller\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\windowsinstaller\\rjtextbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|solutionrelative:windowsinstaller\\rjtextbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\windowsinstaller\\rjtextbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|solutionrelative:windowsinstaller\\rjtextbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\windowsinstaller\\rjbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|solutionrelative:windowsinstaller\\rjbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\windowsinstaller\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|solutionrelative:windowsinstaller\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\windowsinstaller\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|solutionrelative:windowsinstaller\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\windowsinstaller\\dialogshow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC7E286A-F7FA-4F67-8364-890FF1C362FA}|WindowsInstaller\\WindowsInstaller.csproj|solutionrelative:windowsinstaller\\dialogshow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 206,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsInstaller\\Form1.cs",
+              "ToolTip": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\Form1.cs",
+              "RelativeToolTip": "WindowsInstaller\\Form1.cs",
+              "ViewState": "AQIAACUAAAAAAAAAAAAAADgAAABHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T16:29:01.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\Form2.cs",
+              "RelativeDocumentMoniker": "WindowsInstaller\\Form2.cs",
+              "ToolTip": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\Form2.cs",
+              "RelativeToolTip": "WindowsInstaller\\Form2.cs",
+              "ViewState": "AQIAADgAAAAAAAAAAAAAAFAAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T17:00:45.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\Form3.cs",
+              "RelativeDocumentMoniker": "WindowsInstaller\\Form3.cs",
+              "ToolTip": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\Form3.cs",
+              "RelativeToolTip": "WindowsInstaller\\Form3.cs",
+              "ViewState": "AQIAAF8AAAAAAAAAAAAAAOUAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-17T07:26:36.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DialogShow.cs",
+              "DocumentMoniker": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\DialogShow.cs",
+              "RelativeDocumentMoniker": "WindowsInstaller\\DialogShow.cs",
+              "ToolTip": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\DialogShow.cs",
+              "RelativeToolTip": "WindowsInstaller\\DialogShow.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwBEAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-21T14:25:13.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form4.cs",
+              "DocumentMoniker": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\Form4.cs",
+              "RelativeDocumentMoniker": "WindowsInstaller\\Form4.cs",
+              "ToolTip": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\Form4.cs",
+              "RelativeToolTip": "WindowsInstaller\\Form4.cs",
+              "ViewState": "AQIAAD8AAAAAAAAAAADwv1UAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T17:00:22.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\Form3.cs",
+              "RelativeDocumentMoniker": "WindowsInstaller\\Form3.cs",
+              "ToolTip": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WindowsInstaller\\Form3.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-17T06:32:34.023Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 228,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RJTextBox.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\RJTextBox.cs",
+              "RelativeDocumentMoniker": "WindowsInstaller\\RJTextBox.cs",
+              "ToolTip": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\RJTextBox.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WindowsInstaller\\RJTextBox.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T12:48:27.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RJTextBox.cs",
+              "DocumentMoniker": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\RJTextBox.cs",
+              "RelativeDocumentMoniker": "WindowsInstaller\\RJTextBox.cs",
+              "ToolTip": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\RJTextBox.cs",
+              "RelativeToolTip": "WindowsInstaller\\RJTextBox.cs",
+              "ViewState": "AQIAALoAAAAAAAAAAAAAAMsAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T12:28:18.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RJButton.cs",
+              "DocumentMoniker": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\RJButton.cs",
+              "RelativeDocumentMoniker": "WindowsInstaller\\RJButton.cs",
+              "ToolTip": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\RJButton.cs",
+              "RelativeToolTip": "WindowsInstaller\\RJButton.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T07:45:41.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsInstaller\\Form1.cs",
+              "ToolTip": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WindowsInstaller\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-21T15:00:52.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form4.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\Form4.cs",
+              "RelativeDocumentMoniker": "WindowsInstaller\\Form4.cs",
+              "ToolTip": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\Form4.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WindowsInstaller\\Form4.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-19T17:14:16.406Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\Form2.cs",
+              "RelativeDocumentMoniker": "WindowsInstaller\\Form2.cs",
+              "ToolTip": "C:\\Users\\Alexey\\Documents\\\u043F\u0440\u043E\u0433\u0430 \u0432 \u0443\u043D\u0438\u0432\u0435\u0440\u0435\\\u041C\u0430\u0445\u0430\u043E\u043D \u0432\u0438\u043D\u0434\u0430\\WindowsInstaller\\WindowsInstaller\\Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WindowsInstaller\\Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-21T15:00:53.303Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
